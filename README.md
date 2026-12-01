@@ -6,11 +6,14 @@ Suricata and Python. It captures network traffic, evaluates packets
 against detection signatures, generates alerts, and records security
 incidents for analyst review.
 
-**Project type:** Network-Based Intrusion Detection System (NIDS)
-**Engine:** Suricata 8.0.8
-**Ruleset:** Emerging Threats Open
-**Custom detection:** DNS test indicator
-**Incident processing:** Python 3
+| Field | Details |
+|---|---|
+| Project type | Network-Based Intrusion Detection System (NIDS) |
+| Engine | Suricata 8.0.8 |
+| Ruleset | Emerging Threats Open |
+| Custom detection | DNS test indicator |
+| Incident processing | Python 3 |
+| Platform | Kali Linux |
 **Platform:** Kali Linux
 
 ---
