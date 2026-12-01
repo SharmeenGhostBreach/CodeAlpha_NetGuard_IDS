@@ -1,0 +1,41 @@
+NETGUARD IDS — TEST AND VALIDATION RESULTS
+==========================================
+
+Environment:
+- Kali Linux
+- Suricata 8.0.8
+- Python 3
+- Interface: eth0
+
+SURICATA:
+- Service enabled and active
+- Configuration validation passed
+- Emerging Threats Open rules loaded
+- Custom DNS rule SID 1000001 loaded
+
+DETECTION:
+- Controlled DNS query: netguard-lab-test.example
+- Custom alert generated successfully
+- Alert written to EVE JSON
+- Severity: 3 (Medium)
+- Action: allowed (IDS alert only)
+
+PYTHON MONITOR:
+- Existing alerts processed successfully
+- Live monitoring started and stopped successfully
+- Incident records generated
+
+AUTOMATED UNIT TESTS:
+- Incident priority: PASS
+- Incident details: PASS
+- Critical priority: PASS
+- High priority: PASS
+- Alert recording: PASS
+
+TOTAL: 5 PASSED, 0 FAILED
+
+LIMITATIONS:
+- VirtualBox NAT limits visibility to guest traffic.
+- Alerts are recorded for analyst review.
+- No automatic traffic blocking is implemented.
+- Informational update-related alerts are not confirmed attacks.
