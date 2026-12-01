@@ -14,7 +14,6 @@ incidents for analyst review.
 | Custom detection | DNS test indicator |
 | Incident processing | Python 3 |
 | Platform | Kali Linux |
-**Platform:** Kali Linux
 
 ---
 
